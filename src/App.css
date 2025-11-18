@@ -1,0 +1,97 @@
+main{
+  height:100vh;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.cup{
+  width:280px;
+  height:300px;
+  position: relative;
+}
+
+.cup::before{
+  content: '';
+  position: absolute;
+  top:-15px;
+  left:0;
+  width:100%;
+  height:30px;
+  border-radius: 50%;
+  background: rgba(151, 145, 145, 0.517);
+}
+
+.cup-body{
+  width:100%;
+  height:100%;
+  clip-path: url(#cupClip);
+  background: rgba(255, 255, 255, 0.806);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+.layer{
+  width:100%;
+  height:60px;
+  border-radius: 100px/20px;
+  position:relative;
+  transition:height 0.5s linear;
+}
+
+.layer::before{
+  content: '';
+  position: absolute;
+  top:0px;
+  left:0;
+  width:100%;
+  height:20px;
+  border-radius: 50%;
+  background: inherit;
+}
+
+.layer p{
+  position:absolute;
+  top:70%;
+  left:50%;
+  font-family: 'Georgia', serif;        /* warm, classic font */                   /* noticeable but not huge */
+  color: #6f4e37; 
+  transform:translate(-50%,-50%);
+}
+
+.btn {
+  position: absolute;
+  bottom: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid #6f4e37;          /* coffee brown border */
+  background: #fff8f0;                 /* soft cream background */
+  color: #6f4e37;                      /* coffee brown text */
+  font-family: 'Georgia', serif;       /* warm, classic font */
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* subtle depth */
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background: #6f4e37;                 /* coffee brown on hover */
+  color: #fff8f0;                       /* text switches to cream */
+  transform: translateX(-50%) scale(1.05); /* slight grow on hover */
+}
+
+h1 {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Georgia', serif;        /* warm, classic font */
+  font-size: 2rem;                      /* noticeable but not huge */
+  color: #6f4e37;                       /* coffee brown */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3); /* subtle shadow for depth */
+  letter-spacing: 1px;                  /* a bit of spacing for elegance */
+}
